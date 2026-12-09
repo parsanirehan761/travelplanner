@@ -40,3 +40,6 @@ Destination content and weather are demo/sample content. Map tiles come from Ope
 ## Main routes
 
 `/` · `/dashboard` · `/explore` · `/destination/:id` · `/trips` · `/create-trip` · `/trips/:id/itinerary` · `/trips/:id/budget` · `/trips/:id/map` · `/trips/:id/checklist` · `/wishlist` · `/journal` · `/profile` · `/login` · `/register` · `/forgot-password`
+
+## outlook this site's
+<img width="1896" height="897" alt="Screenshot 2026-12-09 124517" src="https://github.com/user-attachments/assets/f3d45140-9783-4bab-8fb3-a8b686efa1b0" />
